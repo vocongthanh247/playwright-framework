@@ -35,6 +35,16 @@ export {
   type DownloadedExportFile,
 } from './download';
 export {
+  assertAccessible,
+  auditAccessibility,
+  DEFAULT_BLOCKING_IMPACTS,
+  DEFAULT_WCAG_TAGS,
+  type AccessibilityAuditOptions,
+  type AccessibilityAuditResult,
+  type AccessibilityImpact,
+  type AccessibilityViolationSummary,
+} from './accessibility';
+export {
   role,
   label,
   text,

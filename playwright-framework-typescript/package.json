@@ -28,9 +28,11 @@
   },
   "peerDependencies": {
     "@playwright/test": ">=1.60.0",
-    "allure-playwright": ">=3.0.0"
+    "allure-playwright": ">=3.0.0",
+    "@axe-core/playwright": ">=4.10.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^9.15.0",
     "@playwright/test": "^1.64.1",
     "@types/node": "^22.7.0",
@@ -45,6 +47,9 @@
   },
   "peerDependenciesMeta": {
     "allure-playwright": {
+      "optional": true
+    },
+    "@axe-core/playwright": {
       "optional": true
     }
   }
