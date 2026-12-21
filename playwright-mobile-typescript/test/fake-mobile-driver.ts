@@ -195,4 +195,10 @@ export class FakeMobileDriver implements MobilewrightDriver {
   async stopRecording(): Promise<RecordingResult> {
     return { status: 'stopped', duration: 1 };
   }
+
+  async isKeyboardVisible(): Promise<boolean> {
+    return false;
+  }
+
+  async hideKeyboard(): Promise<void> {}
 }
