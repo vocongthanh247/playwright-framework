@@ -1,6 +1,6 @@
 # Playwright Java Consumer Template
 
-Standalone Java 17/Maven/TestNG starter for a new web UI test repository. It consumes published Playwright framework artifacts; it is not part of the framework Maven reactor and contains no product URL, credentials, selectors, or test data.
+Standalone Java 21/Maven/TestNG starter for a new web UI test repository. It consumes published Playwright framework artifacts; it is not part of the framework Maven reactor and contains no product URL, credentials, selectors, or test data.
 
 ## What's included
 
