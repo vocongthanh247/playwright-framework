@@ -34,9 +34,9 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^9.15.0",
-    "@playwright/test": "^1.64.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^22.7.0",
-    "allure-playwright": "^3.15.0",
+    "allure-playwright": "^3.16.0",
     "dotenv": "^16.4.5",
     "eslint": "^9.15.0",
     "eslint-config-prettier": "^9.1.0",

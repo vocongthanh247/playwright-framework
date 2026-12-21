@@ -31,7 +31,7 @@ source-hygiene:
 
 java-compile:
   stage: validate
-  image: mcr.microsoft.com/playwright/java:v1.63.0-noble
+  image: mcr.microsoft.com/playwright/java:v1.66.0-noble
   timeout: 15m
   interruptible: true
   variables:
@@ -58,7 +58,7 @@ java-compile:
 
 typescript-compile:
   stage: validate
-  image: mcr.microsoft.com/playwright:v1.64.1-noble
+  image: mcr.microsoft.com/playwright:v1.66.1-noble
   timeout: 15m
   interruptible: true
   variables:
@@ -79,7 +79,7 @@ typescript-compile:
 
 mobile-typescript-compile:
   stage: validate
-  image: mcr.microsoft.com/playwright:v1.64.1-noble
+  image: mcr.microsoft.com/playwright:v1.66.1-noble
   timeout: 15m
   interruptible: true
   variables:
@@ -100,7 +100,7 @@ mobile-typescript-compile:
 
 java-publish:
   stage: publish
-  image: mcr.microsoft.com/playwright/java:v1.63.0-noble
+  image: mcr.microsoft.com/playwright/java:v1.66.0-noble
   timeout: 15m
   needs:
     - secret-scan
@@ -126,7 +126,7 @@ java-publish:
 
 typescript-publish:
   stage: publish
-  image: mcr.microsoft.com/playwright:v1.64.1-noble
+  image: mcr.microsoft.com/playwright:v1.66.1-noble
   timeout: 15m
   needs:
     - secret-scan
@@ -157,7 +157,7 @@ typescript-publish:
 
 mobile-typescript-publish:
   stage: publish
-  image: mcr.microsoft.com/playwright:v1.64.1-noble
+  image: mcr.microsoft.com/playwright:v1.66.1-noble
   timeout: 15m
   needs:
     - secret-scan

@@ -19,7 +19,7 @@
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <playwright.version>1.63.0</playwright.version>
+        <playwright.version>1.66.0</playwright.version>
         <cucumber.version>7.34.6</cucumber.version>
         <testng.version>7.12.0</testng.version>
         <slf4j.version>2.0.18</slf4j.version>
